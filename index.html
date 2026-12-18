@@ -721,9 +721,9 @@
         const paypalLink = document.getElementById('paypal-link');
         paypalLink.addEventListener('click', (e) => {
             const hrefVal = paypalLink.getAttribute('href') || '';
-            if (hrefVal.includes('https://www.paypal.com/pool/9v3AlK8sNF') || hrefVal.trim() === '') {
+            if (hrefVal.includes('INCOLLA_QUI_IL_LINK_PAYPAL') || hrefVal.trim() === '') {
                 e.preventDefault();
-                showToast('⚠️ Ops! Sei incappata in un errore.’);
+                showToast('⚠️ Ops! Ricordati di sostituire INCOLLA_QUI_IL_LINK_PAYPAL con il link vero della colletta nel file index.html.');
             }
         });
 
