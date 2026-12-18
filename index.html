@@ -723,7 +723,7 @@
             const hrefVal = paypalLink.getAttribute('href') || '';
             if (hrefVal.includes('INCOLLA_QUI_IL_LINK_PAYPAL') || hrefVal.trim() === '') {
                 e.preventDefault();
-                showToast('⚠️ Ops! Ricordati di sostituire INCOLLA_QUI_IL_LINK_PAYPAL con il link vero della colletta nel file index.html.');
+                showToast('⚠️ Ops! Sei incappata in un errore :(');
             }
         });
 
